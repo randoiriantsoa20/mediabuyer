@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rando Iriantsoa R. | Media Buyer & Growth Marketer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;       /* Bleu nuit très sombre */
+            --card-bg: #1e293b;       /* Cartes bleu acier */
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+            --accent: #38bdf8;         /* Cyan dynamique */
+            --accent-green: #22c55e;   /* Vert ROI */
+            --border: #334155;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            margin-top: 40px;
+        }
+
+        header { margin-bottom: 50px; }
+        h1 { font-size: 2.5em; font-weight: 800; margin-bottom: 10px; }
+        .subtitle { font-size: 1.2em; color: var(--accent); font-weight: 600; margin-bottom: 20px; }
+        p { color: var(--text-sub); line-height: 1.6; }
+
+        .contact-links a {
+            margin-right: 12px;
+            border: 1px solid var(--border);
+            padding: 8px 16px;
+            border-radius: 6px;
+            background: var(--card-bg);
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        section { margin-bottom: 50px; }
+        h2.section-title {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+            font-size: 1.5em;
+        }
+
+        /* --- CARTE ÉTUDE DE CAS / MEDIA BUYING --- */
+        .case-study {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+        .case-study h3 { margin-top: 0; color: #fff; font-size: 1.3em; }
+
+        /* Kpis Grid */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .kpi-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border);
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .kpi-label { font-size: 0.75em; color: var(--text-sub); text-transform: uppercase; letter-spacing: 0.5px; }
+        .kpi-value { font-size: 1.4em; font-weight: 800; color: var(--accent-green); margin-top: 5px; }
+
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+        .tag {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+            font-size: 0.9em;
+            color: var(--text-sub);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Rando Iriantsoa RAZANAJATOVO</h1>
+            <p class="subtitle">Media Buyer | Specialist Meta Ads, TikTok Ads & Traffic Manager</p>
+            <p>Spécialisé dans la gestion de budgets publicitaires, l'acquisition de prospects (leads) qualifiés et l'optimisation du retour sur investissement publicitaire (ROAS).</p>
+            <div class="contact-links" style="margin-top: 25px;">
+                <a href="#">LinkedIn</a>
+                <a href="mailto:votre.email@email.com">Me contacter</a>
+            </div>
+        </header>
+
+        <section>
+            <h2 class="section-title">Études de Cas & Campagnes</h2>
+
+            <article class="case-study">
+                <h3>Campagne Acquisition & Reciblage — E-commerce & Services</h3>
+                <p><strong>Objectif :</strong> Générer des conversions qualifiées en diminuant le coût par acquisition (CPA) grâce à une restructuration des audiences et A/B testing visuel.</p>
+                
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-label">ROAS Moyen</div>
+                        <div class="kpi-value">3.8x</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-label">Réduction CPA</div>
+                        <div class="kpi-value">-25%</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-label">Impressions</div>
+                        <div class="kpi-value">150k+</div>
+                    </div>
+                </div>
+
+                <div class="tags">
+                    <span class="tag">Meta Ads (Facebook/Instagram)</span>
+                    <span class="tag">Ciblage Lookalike</span>
+                    <span class="tag">Retargeting</span>
+                    <span class="tag">A/B Testing</span>
+                </div>
+            </article>
+
+        </section>
+
+        <footer>
+            <p>© 2026 Rando Iriantsoa R. — Media Buyer Portfolio</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
